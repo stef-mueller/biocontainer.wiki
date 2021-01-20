@@ -1,6 +1,6 @@
 # docker related
 ## Building docker container
-name for container repository needs to be all lowercase
+Errors in building docker container from Dockerfile can be caused by naming. The name for container repositories must be all lowercase.
 
 # singularity related
 ## pulling images from dockerhub
