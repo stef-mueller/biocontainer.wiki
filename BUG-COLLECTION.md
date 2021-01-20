@@ -16,3 +16,5 @@ export SINGULARITY_LOCALCACHEDIR
 export SINGULARITY_CACHEDIR
 export SINGULARITY_TMPDIR
 ```
+
+On CS Cluster UCL it is recommended to create a folder under `/scratch0/<username>`. This folder must be deleted after the build.
